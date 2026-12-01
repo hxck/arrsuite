@@ -141,7 +141,7 @@ There's a ton of clients for downloading, these are the most popular.
     - Deleterr is a Python script designed to help you manage available disk space in your Plex media server
 - [Janittor](https://github.com/Schaka/janitorr)
     - Cleans your Radarr, Sonarr, Jellyseerr and Jellyfin before you run out of space
-- [Maintainerr](https://github.com/jorenn92/Maintainerr)
+- [Maintainerr](https://github.com/Maintainerr/Maintainerr)
     - Looks and smells like Overseerr, does the opposite. Maintenance tool for the Plex ecosystem
 - [Unpackerr](https://github.com/Unpackerr/unpackerr)
     - Extracts downloads for Radarr, Sonarr, Lidarr, Readarr, and/or a Watch folder - Deletes extracted files after import
